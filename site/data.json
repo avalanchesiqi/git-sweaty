@@ -28650,6 +28650,20 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "hour": 15,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "hour": 16,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -61837,11 +61851,21 @@
           "distance": 12904.0,
           "elevation_gain": 143.0,
           "moving_time": 4274.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            "21195020267",
+            "21195023967"
+          ],
+          "count": 2,
+          "distance": 18757.0,
+          "elevation_gain": 114.0,
+          "moving_time": 4741.0
         }
       }
     }
   },
-  "generated_at": "2026-12-01T05:30:57.864391+00:00",
+  "generated_at": "2026-12-02T12:51:37.063409+00:00",
   "other_bucket": "OtherSports",
   "repo": "avalanchesiqi/git-sweaty",
   "source": "strava",
