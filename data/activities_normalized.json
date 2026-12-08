@@ -53285,5 +53285,31 @@
     "start_date_local": "2026-12-05T10:44:55Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 10395.0,
+    "elevation_gain": 88.0,
+    "id": "21256825065",
+    "moving_time": 3136.0,
+    "name": "IU is the B1G Football Champion!",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-06T22:45:39Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 13916.0,
+    "elevation_gain": 260.0,
+    "id": "21268403592",
+    "moving_time": 4224.0,
+    "name": "Night Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-07T21:20:52Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
