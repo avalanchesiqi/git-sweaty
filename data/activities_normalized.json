@@ -53389,5 +53389,18 @@
     "start_date_local": "2026-12-12T12:53:50Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 18634.0,
+    "elevation_gain": 107.0,
+    "id": "21336818586",
+    "moving_time": 5736.0,
+    "name": "Nashville",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-13T14:29:58Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
