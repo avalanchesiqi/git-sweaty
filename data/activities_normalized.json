@@ -53415,5 +53415,18 @@
     "start_date_local": "2026-12-14T09:59:06Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 16339.0,
+    "elevation_gain": 90.0,
+    "id": "21355914896",
+    "moving_time": 5066.0,
+    "name": "Roswell",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-15T10:13:18Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
