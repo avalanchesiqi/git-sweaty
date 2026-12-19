@@ -53454,5 +53454,18 @@
     "start_date_local": "2026-12-17T09:27:59Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 10784.0,
+    "elevation_gain": 136.0,
+    "id": "21392506626",
+    "moving_time": 3316.0,
+    "name": "Raccoon Mountain",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-18T16:37:20Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
