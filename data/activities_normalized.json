@@ -53467,5 +53467,18 @@
     "start_date_local": "2026-12-18T16:37:20Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 80009.0,
+    "elevation_gain": 2401.0,
+    "id": "21403049961",
+    "moving_time": 31243.0,
+    "name": "Lookout Mountain 50M",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-19T07:30:38Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
