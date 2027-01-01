@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:12:03.695186+00:00",
+  "generated_at": "2027-01-01T21:34:53.767593+00:00",
   "years": {
     "2014": {
       "Ride": {
@@ -33462,6 +33462,15 @@
           "distance": 19911.0,
           "elevation_gain": 169.0,
           "moving_time": 5581.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "21541419098"
+          ],
+          "count": 1,
+          "distance": 42292.0,
+          "elevation_gain": 126.0,
+          "moving_time": 12461.0
         }
       }
     }
